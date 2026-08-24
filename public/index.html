@@ -14,7 +14,21 @@
         name="theme-color"
         content="#0b0b0b"
     >
-    <link rel="manifest" href="manifest.json">
+
+    <link
+        rel="manifest"
+        href="manifest.json"
+    >
+
+    <link 
+    
+       rel="apple-touch-icon" 
+       href="/icon-192.png">
+    
+
+    <meta name="mobile-web-app-capable" content="yes">
+    >
+
     <title>My Gym Tracker</title>
 
     <link
@@ -24,41 +38,14 @@
 
 </head>
 
-<!-- VIDEO MODAL -->
-
-<div
-    class="video-modal"
-    id="videoModal"
->
-
-    <div class="video-box">
-
-        <button
-            class="close-video"
-            onclick="closeVideo()"
-        >
-            ✕
-        </button>
-
-        <h3 id="videoTitle">
-            Exercise
-        </h3>
-
-        <video
-            id="exerciseVideo"
-            controls
-            playsinline
-        ></video>
-
-    </div>
-
-</div>
 
 <body>
 
     <main class="app">
 
+        <!-- ================================= -->
         <!-- HEADER -->
+        <!-- ================================= -->
 
         <header class="header">
 
@@ -86,7 +73,9 @@
         </header>
 
 
+        <!-- ================================= -->
         <!-- PROGRESS -->
+        <!-- ================================= -->
 
         <section class="progress-card">
 
@@ -102,6 +91,7 @@
 
             </div>
 
+
             <div class="progress-bar">
 
                 <div
@@ -110,6 +100,7 @@
 
             </div>
 
+
             <p id="setCount">
                 0 / 0 sets completed
             </p>
@@ -117,7 +108,21 @@
         </section>
 
 
+        <!-- ================================= -->
+        <!-- WEEKLY PLAN BUTTON -->
+        <!-- ================================= -->
+
+        <button
+            class="weekly-button"
+            onclick="openWeeklyPlan()"
+        >
+            📅 Weekly Plan
+        </button>
+
+
+        <!-- ================================= -->
         <!-- WORKOUT -->
+        <!-- ================================= -->
 
         <section>
 
@@ -133,11 +138,96 @@
 
             </div>
 
-            <div id="workoutContainer"></div>
+
+            <div
+                id="workoutContainer"
+            ></div>
 
         </section>
 
     </main>
+
+
+
+    <!-- ===================================== -->
+    <!-- VIDEO MODAL -->
+    <!-- ===================================== -->
+
+    <div
+        class="video-modal"
+        id="videoModal"
+    >
+
+        <div class="video-box">
+
+            <button
+                class="close-video"
+                onclick="closeVideo()"
+            >
+                ✕
+            </button>
+
+
+            <h3 id="videoTitle">
+                Exercise
+            </h3>
+
+
+            <video
+                id="exerciseVideo"
+                controls
+                playsinline
+            ></video>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ===================================== -->
+    <!-- WEEKLY PLAN MODAL -->
+    <!-- ===================================== -->
+
+    <div
+        class="weekly-modal"
+        id="weeklyModal"
+    >
+
+        <div class="weekly-box">
+
+            <button
+                class="close-weekly"
+                onclick="closeWeeklyPlan()"
+            >
+                ✕
+            </button>
+
+
+            <h2>
+                Weekly Plan
+            </h2>
+
+
+            <p class="weekly-subtitle">
+                Select a day to view its workout
+            </p>
+
+
+            <div
+                id="weeklyDays"
+                class="weekly-days"
+            ></div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ===================================== -->
+    <!-- JAVASCRIPT -->
+    <!-- ===================================== -->
 
     <script src="app.js"></script>
 

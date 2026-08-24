@@ -5,32 +5,32 @@
       {
         "name": "Bench Press",
         "sets": 4,
-        "reps": 10,
-        "video":  "/videos/bench-press.mp4"
+        "reps": 8,
+        "video": "/videos/monday/bench-press.mp4"
       },
       {
         "name": "Incline Dumbbell Press",
         "sets": 3,
         "reps": 10,
-        "video": "/videos/incline-dumbbell-press.mp4"
+        "video": "/videos/monday/incline-dumbbell-press.mp4"
       },
       {
-        "name": "Cable Fly",
+        "name": "Chest Fly",
         "sets": 3,
         "reps": 12,
-        "video": "/videos/cable-fly.mp4"
+        "video": "/videos/monday/chest-fly.mp4"
       },
       {
         "name": "Tricep Pushdown",
         "sets": 3,
         "reps": 12,
-        "video": "/videos/tricep-pushdown.mp4"
+        "video": "/videos/monday/tricep-pushdown.mp4"
       },
       {
         "name": "Overhead Tricep Extension",
         "sets": 3,
         "reps": 12,
-        "video":  "/videos/overhead-tricep-extension.mp4"
+        "video": "/videos/monday/overhead-tricep-extension.mp4"
       }
     ]
   },
@@ -42,169 +42,223 @@
         "name": "Lat Pulldown",
         "sets": 4,
         "reps": 10,
-        "video": ""
+        "video": "/videos/tuesday/lat-pulldown.mp4"
       },
       {
         "name": "Seated Cable Row",
         "sets": 3,
         "reps": 10,
-        "video": ""
+        "video": "/videos/tuesday/seated-cable-row.mp4"
       },
       {
         "name": "One Arm Dumbbell Row",
         "sets": 3,
         "reps": 10,
-        "video": ""
+        "video": "/videos/tuesday/one-arm-dumbbell-row.mp4"
+      },
+      {
+        "name": "Face Pull",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/tuesday/face-pull.mp4"
       },
       {
         "name": "Dumbbell Curl",
         "sets": 3,
         "reps": 12,
-        "video": ""
+        "video": "/videos/tuesday/dumbbell-curl.mp4"
       },
       {
         "name": "Hammer Curl",
         "sets": 3,
         "reps": 12,
-        "video": ""
+        "video": "/videos/tuesday/hammer-curl.mp4"
       }
     ]
   },
 
   "wednesday": {
-    "muscles": ["Legs", "Shoulders"],
+    "muscles": ["Quads", "Hamstrings"],
     "exercises": [
       {
-        "name": "Squats",
+        "name": "Squat",
         "sets": 4,
-        "reps": 10,
-        "video": ""
+        "reps": 8,
+        "video": "/videos/wednesday/squat.mp4"
       },
       {
         "name": "Leg Press",
         "sets": 3,
         "reps": 10,
-        "video": ""
+        "video": "/videos/wednesday/leg-press.mp4"
       },
-      {
-        "name": "Leg Curl",
-        "sets": 3,
-        "reps": 12,
-        "video": ""
-      },
-      {
-        "name": "Shoulder Press",
-        "sets": 3,
-        "reps": 10,
-        "video": ""
-      },
-      {
-        "name": "Lateral Raise",
-        "sets": 3,
-        "reps": 12,
-        "video": ""
-      }
-    ]
-  },
-
-  "thursday": {
-    "muscles": ["Chest", "Triceps"],
-    "exercises": [
-      {
-        "name": "Incline Bench Press",
-        "sets": 4,
-        "reps": 10,
-        "video": ""
-      },
-      {
-        "name": "Dumbbell Bench Press",
-        "sets": 3,
-        "reps": 10,
-        "video": ""
-      },
-      {
-        "name": "Chest Fly",
-        "sets": 3,
-        "reps": 12,
-        "video": ""
-      },
-      {
-        "name": "Rope Pushdown",
-        "sets": 3,
-        "reps": 12,
-        "video": ""
-      }
-    ]
-  },
-
-  "friday": {
-    "muscles": ["Back", "Biceps"],
-    "exercises": [
-      {
-        "name": "Pull Ups",
-        "sets": 4,
-        "reps": 8,
-        "video": ""
-      },
-      {
-        "name": "Barbell Row",
-        "sets": 3,
-        "reps": 10,
-        "video": ""
-      },
-      {
-        "name": "Cable Row",
-        "sets": 3,
-        "reps": 12,
-        "video": ""
-      },
-      {
-        "name": "EZ Bar Curl",
-        "sets": 3,
-        "reps": 10,
-        "video": ""
-      }
-    ]
-  },
-
-  "saturday": {
-    "muscles": ["Legs", "Shoulders"],
-    "exercises": [
       {
         "name": "Leg Extension",
         "sets": 3,
         "reps": 12,
-        "video": ""
+        "video": "/videos/wednesday/leg-extension.mp4"
       },
       {
         "name": "Romanian Deadlift",
         "sets": 3,
         "reps": 10,
-        "video": ""
+        "video": "/videos/wednesday/romanian-deadlift.mp4"
+      },
+      {
+        "name": "Leg Curl",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/wednesday/leg-curl.mp4"
       },
       {
         "name": "Calf Raises",
-        "sets": 4,
+        "sets": 3,
         "reps": 15,
-        "video": ""
-      },
-      {
-        "name": "Arnold Press",
-        "sets": 3,
-        "reps": 10,
-        "video": ""
-      },
-      {
-        "name": "Front Raise",
-        "sets": 3,
-        "reps": 12,
-        "video": ""
+        "video": "/videos/wednesday/calf-raises.mp4"
       }
     ]
   },
 
-  "sunday": {
-    "muscles": ["Rest Day"],
+  "thursday": {
+    "muscles": ["Shoulders", "Abs"],
+    "exercises": [
+      {
+        "name": "Shoulder Press",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/thursday/shoulder-press.mp4"
+      },
+      {
+        "name": "Lateral Raise",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/thursday/lateral-raise.mp4"
+      },
+      {
+        "name": "Rear Delt Fly",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/thursday/rear-delt-fly.mp4"
+      },
+      {
+        "name": "Front Raise",
+        "sets": 2,
+        "reps": 12,
+        "video": "/videos/thursday/front-raise.mp4"
+      },
+      {
+        "name": "Plank",
+        "sets": 3,
+        "reps": 30,
+        "video": "/videos/thursday/plank.mp4"
+      },
+      {
+        "name": "Dead Bug",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/thursday/dead-bug.mp4"
+      },
+      {
+        "name": "Reverse Crunch",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/thursday/reverse-crunch.mp4"
+      }
+    ]
+  },
+
+  "friday": {
+    "muscles": ["Chest", "Back"],
+    "exercises": [
+      {
+        "name": "Incline Bench Press",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/friday/incline-bench-press.mp4"
+      },
+      {
+        "name": "Dumbbell Bench Press",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/friday/dumbbell-bench-press.mp4"
+      },
+      {
+        "name": "Cable Fly",
+        "sets": 2,
+        "reps": 12,
+        "video": "/videos/friday/cable-fly.mp4"
+      },
+      {
+        "name": "Pull Ups",
+        "sets": 3,
+        "reps": 8,
+        "video": "/videos/friday/pull-ups.mp4"
+      },
+      {
+        "name": "Barbell Row",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/friday/barbell-row.mp4"
+      },
+      {
+        "name": "Lat Pulldown",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/friday/lat-pulldown.mp4"
+      }
+    ]
+  },
+
+  "saturday": {
+    "muscles": ["Recovery Day"],
     "exercises": []
+  },
+
+  "sunday": {
+    "muscles": ["Arms", "Abs"],
+    "exercises": [
+      {
+        "name": "EZ Bar Curl",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/sunday/ez-bar-curl.mp4"
+      },
+      {
+        "name": "Hammer Curl",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/sunday/hammer-curl.mp4"
+      },
+      {
+        "name": "Tricep Pushdown",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/sunday/tricep-pushdown.mp4"
+      },
+      {
+        "name": "Overhead Tricep Extension",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/sunday/overhead-tricep-extension.mp4"
+      },
+      {
+        "name": "Plank",
+        "sets": 3,
+        "reps": 30,
+        "video": "/videos/sunday/plank.mp4"
+      },
+      {
+        "name": "Reverse Crunch",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/sunday/reverse-crunch.mp4"
+      },
+      {
+        "name": "Bird Dog",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/sunday/bird-dog.mp4"
+      }
+    ]
   }
 }
