@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0b0b0b"
+    >
+    <link rel="manifest" href="manifest.json">
+    <title>My Gym Tracker</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<!-- VIDEO MODAL -->
+
+<div
+    class="video-modal"
+    id="videoModal"
+>
+
+    <div class="video-box">
+
+        <button
+            class="close-video"
+            onclick="closeVideo()"
+        >
+            ✕
+        </button>
+
+        <h3 id="videoTitle">
+            Exercise
+        </h3>
+
+        <video
+            id="exerciseVideo"
+            controls
+            playsinline
+        ></video>
+
+    </div>
+
+</div>
+
+<body>
+
+    <main class="app">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div>
+
+                <p class="small-title">
+                    MY WORKOUT
+                </p>
+
+                <h1 id="dayTitle">
+                    Loading...
+                </h1>
+
+                <p id="muscleTitle">
+                    Loading workout...
+                </p>
+
+            </div>
+
+            <div
+                class="date"
+                id="todayDate"
+            ></div>
+
+        </header>
+
+
+        <!-- PROGRESS -->
+
+        <section class="progress-card">
+
+            <div class="progress-top">
+
+                <span>
+                    Today's Progress
+                </span>
+
+                <strong id="progressText">
+                    0%
+                </strong>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div
+                    id="progressFill"
+                ></div>
+
+            </div>
+
+            <p id="setCount">
+                0 / 0 sets completed
+            </p>
+
+        </section>
+
+
+        <!-- WORKOUT -->
+
+        <section>
+
+            <div class="section-title">
+
+                <h2>
+                    Today's Exercises
+                </h2>
+
+                <span>
+                    🔥
+                </span>
+
+            </div>
+
+            <div id="workoutContainer"></div>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

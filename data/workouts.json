@@ -1,0 +1,210 @@
+{
+  "monday": {
+    "muscles": ["Chest", "Triceps"],
+    "exercises": [
+      {
+        "name": "Bench Press",
+        "sets": 4,
+        "reps": 10,
+        "video":  "/videos/bench-press.mp4"
+      },
+      {
+        "name": "Incline Dumbbell Press",
+        "sets": 3,
+        "reps": 10,
+        "video": "/videos/incline-dumbbell-press.mp4"
+      },
+      {
+        "name": "Cable Fly",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/cable-fly.mp4"
+      },
+      {
+        "name": "Tricep Pushdown",
+        "sets": 3,
+        "reps": 12,
+        "video": "/videos/tricep-pushdown.mp4"
+      },
+      {
+        "name": "Overhead Tricep Extension",
+        "sets": 3,
+        "reps": 12,
+        "video":  "/videos/overhead-tricep-extension.mp4"
+      }
+    ]
+  },
+
+  "tuesday": {
+    "muscles": ["Back", "Biceps"],
+    "exercises": [
+      {
+        "name": "Lat Pulldown",
+        "sets": 4,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Seated Cable Row",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "One Arm Dumbbell Row",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Dumbbell Curl",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      },
+      {
+        "name": "Hammer Curl",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      }
+    ]
+  },
+
+  "wednesday": {
+    "muscles": ["Legs", "Shoulders"],
+    "exercises": [
+      {
+        "name": "Squats",
+        "sets": 4,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Leg Press",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Leg Curl",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      },
+      {
+        "name": "Shoulder Press",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Lateral Raise",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      }
+    ]
+  },
+
+  "thursday": {
+    "muscles": ["Chest", "Triceps"],
+    "exercises": [
+      {
+        "name": "Incline Bench Press",
+        "sets": 4,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Dumbbell Bench Press",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Chest Fly",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      },
+      {
+        "name": "Rope Pushdown",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      }
+    ]
+  },
+
+  "friday": {
+    "muscles": ["Back", "Biceps"],
+    "exercises": [
+      {
+        "name": "Pull Ups",
+        "sets": 4,
+        "reps": 8,
+        "video": ""
+      },
+      {
+        "name": "Barbell Row",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Cable Row",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      },
+      {
+        "name": "EZ Bar Curl",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      }
+    ]
+  },
+
+  "saturday": {
+    "muscles": ["Legs", "Shoulders"],
+    "exercises": [
+      {
+        "name": "Leg Extension",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      },
+      {
+        "name": "Romanian Deadlift",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Calf Raises",
+        "sets": 4,
+        "reps": 15,
+        "video": ""
+      },
+      {
+        "name": "Arnold Press",
+        "sets": 3,
+        "reps": 10,
+        "video": ""
+      },
+      {
+        "name": "Front Raise",
+        "sets": 3,
+        "reps": 12,
+        "video": ""
+      }
+    ]
+  },
+
+  "sunday": {
+    "muscles": ["Rest Day"],
+    "exercises": []
+  }
+}
